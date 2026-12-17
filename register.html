@@ -1,0 +1,92 @@
+
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Student Management Portal - Register</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+    <a href="#main-content" class="skip-link">Skip to main content</a>
+
+    <header>
+        <h1>Student Management Portal</h1>
+        <p>HTTP Requests and Student Registration</p>
+    </header>
+
+    <nav aria-label="Main navigation">
+        <a href="index.html">Home</a>
+        <a href="students.html">Students</a>
+        <a href="register.html" aria-current="page">Register</a>
+    </nav>
+
+    <main id="main-content">
+
+        <section>
+            <h2>Search Student - GET Request</h2>
+
+            <form action="/student" method="get">
+
+                <label for="search-id">Student ID:</label>
+                <input type="text" id="search-id"
+                       name="id" required>
+
+                <button type="submit">Search Student</button>
+
+            </form>
+        </section>
+
+        <section>
+            <h2>Student Registration - POST Request</h2>
+
+            <form action="/register" method="post">
+
+                <fieldset>
+                    <legend>Personal Information</legend>
+
+                    <label for="name">Full Name:</label>
+                    <input type="text" id="name" name="name"
+                           autocomplete="name" required>
+
+                    <label for="email">Email Address:</label>
+                    <input type="email" id="email" name="email"
+                           autocomplete="email" required>
+
+                    <label for="phone">Phone Number:</label>
+                    <input type="tel" id="phone" name="phone"
+                           autocomplete="tel">
+
+                </fieldset>
+
+                <fieldset>
+                    <legend>Course Information</legend>
+
+                    <label for="student-id">Student ID:</label>
+                    <input type="text" id="student-id"
+                           name="studentId" required>
+
+                    <label for="course">Select Course:</label>
+                    <select id="course" name="course" required>
+                        <option value="">Choose a course</option>
+                        <option value="CSE">Computer Science</option>
+                        <option value="IT">Information Technology</option>
+                        <option value="ECE">Electronics</option>
+                    </select>
+
+                </fieldset>
+
+                <button type="submit">Register Student</button>
+
+            </form>
+        </section>
+
+    </main>
+
+    <footer>
+        <p>&copy; 2026 Student Management Portal</p>
+    </footer>
+
+</body>
+</html>
